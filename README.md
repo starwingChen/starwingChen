@@ -18,6 +18,8 @@ Here are some ideas to get you started:
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A9FE&center=true&vCenter=true&width=435&lines=Just+someone+who+codes+for+fun." alt="Typing SVG" />
 -->
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=393939&center=true&vCenter=true&width=435&lines=Just+someone+who+codes+for+fun." alt="Typing SVG" />
+  <br/>
+  <sub>兴 趣 使 然 的 程 序 员 罢 了</sub>
 </div>
 <!--
 <div align="center">
